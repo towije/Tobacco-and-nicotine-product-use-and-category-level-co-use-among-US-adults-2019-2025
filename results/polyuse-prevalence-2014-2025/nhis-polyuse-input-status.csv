@@ -1,0 +1,14 @@
+year,variant,n_records,n_complete,n_incomplete,weighted_complete_pct,n_unknown_sex,n_unknown_age,n_strata,design_df,source_file,source_object,smoking_definition
+2014,main,36697,36457,240,99.335113997584,0,0,300,300,data/nhis0418.RData,d14,cigarettes_other_smoked_combined
+2014,include_rarely_2014,36697,36457,240,99.335113997584,0,0,300,300,data/nhis0418.RData,d14,cigarettes_other_smoked_combined
+2015,main,33672,31650,2022,93.5717415396528,0,0,300,300,data/nhis0418.RData,d15+d15c,cigarettes_cigars_pipes_hookah
+2016,main,33028,32871,157,99.4522489954556,0,0,52,603,data/nhis0418.RData,d16,cigarettes_cigars_pipes_hookah
+2017,main,26742,26593,149,99.461985452681,0,0,52,482,data/nhis0418.RData,d17,cigarettes_cigars_pipes_hookah
+2018,main,25417,25291,126,99.5428375605523,0,0,52,485,data/nhis0418.RData,d18,cigarettes_cigars_pipes_hookah
+2019,main,31997,31161,836,96.9838553958482,3,81,52,556,data/nhis1925.RData,d19,cigarettes_cigars_pipes_hookah
+2020,main,31568,30932,636,97.8242368898616,2,70,52,572,data/nhis1925.RData,d20,cigarettes_cigars_pipes_hookah
+2021,main,29482,28558,924,96.807073592607,2,86,52,591,data/nhis1925.RData,d21,cigarettes_cigars_pipes_hookah
+2022,main,27651,26891,760,97.110433868647,3,64,52,571,data/nhis1925.RData,d22,cigarettes_cigars_pipes_hookah
+2023,main,29522,28442,1080,96.2566593899699,6,65,52,610,data/nhis1925.RData,d23,cigarettes_cigars_pipes_hookah
+2024,main,32629,31830,799,97.5002793197699,5,52,52,610,data/nhis1925.RData,d24,cigarettes_cigars_only
+2025,main,24215,23518,697,97.1254222366603,25,60,46,562,data/nhis1925.RData,d25,cigarettes_cigars_only

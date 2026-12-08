@@ -1,0 +1,7 @@
+figure,family,indicator,grouping,n_estimates,n_small_cells,n_missing_ci
+nhis-products-current-total,products,current,total,33,0,0
+nhis-products-daily-total,products,daily,total,33,0,0
+nhis-polyuse_counts-current-total,polyuse_counts,current,total,28,0,0
+nhis-polyuse_counts-daily-total,polyuse_counts,daily,total,28,7,1
+nhis-polyuse_patterns-current-total,polyuse_patterns,current,total,28,0,0
+nhis-polyuse_patterns-daily-total,polyuse_patterns,daily,total,28,10,1

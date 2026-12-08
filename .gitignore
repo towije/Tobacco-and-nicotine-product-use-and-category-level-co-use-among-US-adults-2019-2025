@@ -1,0 +1,30 @@
+# Whitelist approach: ignore everything in the project root by default,
+# then explicitly re-include only what belongs in the public repository.
+/*
+
+# Repository metadata
+!/.gitignore
+!/README.md
+!/LICENSE
+
+# R scripts in the project root
+!/*.r
+!/*.R
+
+# Selected results only
+!/results/
+/results/*
+!/results/figures/
+!/results/polyuse-prevalence-2014-2025/
+!/results/product-prevalence-2014-2025/
+
+# Reviewed manuscript
+!/manuscript reviewed/
+
+# Never commit, wherever they appear
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+~$*
+*.tmp

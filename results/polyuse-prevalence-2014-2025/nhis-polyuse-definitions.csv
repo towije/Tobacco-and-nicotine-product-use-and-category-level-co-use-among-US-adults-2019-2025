@@ -1,0 +1,15 @@
+outcome,table,definition
+no_use,category_count,0 categories
+any_use,category_count,At least 1 category
+single_use,category_count,Exactly 1 category
+dual_use,category_count,Exactly 2 categories
+triple_use,category_count,Exactly 3 categories
+poly_use,category_count,At least 2 categories
+pattern_none,exclusive_pattern,No category
+pattern_smoked_only,exclusive_pattern,Smoked tobacco only
+pattern_ecigarettes_only,exclusive_pattern,E-cigarettes only
+pattern_smokeless_only,exclusive_pattern,Smokeless products only
+pattern_smoked_ecigarettes,exclusive_pattern,"Smoked tobacco + e-cigarettes, without smokeless"
+pattern_smoked_smokeless,exclusive_pattern,"Smoked tobacco + smokeless, without e-cigarettes"
+pattern_ecigarettes_smokeless,exclusive_pattern,"E-cigarettes + smokeless, without smoked tobacco"
+pattern_all_three,exclusive_pattern,All three categories
